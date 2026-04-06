@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonne Surprise | Luxury Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">BONNE <span>SURPRISE</span></div>
+        <div class="nav-links">
+            <a href="#home">Accueil</a>
+            <a href="#galerie">Réalisations</a>
+            <a href="#commander" class="btn-order-nav">Commander</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">Digital Business & Home Delivery</span>
+            <h1>L'émotion livrée à <span>domicile</span></h1>
+            <p>Spécialiste de la surprise personnalisée. Nous transformons vos intentions en moments inoubliables.</p>
+            <div class="hero-btns">
+                <a href="#commander" class="btn-main">Faire une commande</a>
+                <a href="#galerie" class="btn-secondary">Voir mes créations</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1549465220-1d8c9d9c674a?auto=format&fit=crop&w=800&q=80" alt="Livraison Luxe">
+        </div>
+    </header>
+
+    <section class="exposition" id="galerie">
+        <h2 class="section-title">Exposition de nos <span>Commandes</span></h2>
+        <p class="section-subtitle">Découvrez quelques-uns de nos derniers cadeaux livrés avec amour.</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal('Coffret Rose Gold', 'Une commande spéciale pour un anniversaire, incluant fleurs et bijoux.')">
+                <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=500&q=80" alt="Commande 1">
+                <div class="overlay"><span>Voir Détails</span></div>
+            </div>
+            <div class="gallery-item" onclick="openModal('Surprise Digitale', 'Pack commandé via Instagram pour une livraison express.')">
+                <img src="https://images.unsplash.com/photo-1527018601619-a508a2be00cd?auto=format&fit=crop&w=500&q=80" alt="Commande 2">
+                <div class="overlay"><span>Voir Détails</span></div>
+            </div>
+            <div class="gallery-item" onclick="openModal('Panier Douceur', 'Composition de fleurs fraîches et chocolats premium.')">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=80" alt="Commande 3">
+                <div class="overlay"><span>Voir Détails</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order-section" id="commander">
+        <div class="order-box">
+            <h2>Prêt à faire une <span>Bonne Surprise</span> ?</h2>
+            <p>Décrivez-nous votre projet (budget, type de cadeau, ville de livraison). Nous vous répondrons instantanément sur nos réseaux sociaux.</p>
+            <textarea id="orderDesc" placeholder="Ex: Je veux un coffret de fleurs pour demain à 14h..."></textarea>
+            <div class="social-btns">
+                <a href="https://www.facebook.com/BonneSurpriise" target="_blank" class="fb-btn">Facebook Messenger</a>
+                <a href="#" class="insta-btn">Instagram DM</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
